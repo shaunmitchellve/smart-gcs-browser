@@ -1,0 +1,5 @@
+{
+  "name": "Smart GCS Manager",
+  "description": "A modern, intelligent file manager interface for Google Cloud Storage buckets. Features virtual folder navigation, metadata editing, file operations, and Gemini-powered auto-tagging.",
+  "requestFramePermissions": []
+}
